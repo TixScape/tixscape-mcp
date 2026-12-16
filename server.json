@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.tixscape/tixscape",
+  "title": "TixScape",
+  "description": "Compare ticket prices across retailers and find the lowest all-in price.",
+  "version": "3.1.0",
+  "websiteUrl": "https://tixscape.com/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tixscape.com/mcp"
+    }
+  ]
+}
