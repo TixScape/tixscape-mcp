@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tixscape": {
+      "type": "http",
+      "url": "https://tixscape.com/mcp"
+    }
+  }
+}
