@@ -1,0 +1,10 @@
+{
+  "name": "tixscape",
+  "version": "1.0.0",
+  "description": "Find upcoming concerts, sports and theater events and compare the lowest all-in ticket prices across retailers. Remote, read-only, no login.",
+  "mcpServers": {
+    "tixscape": {
+      "httpUrl": "https://tixscape.com/mcp"
+    }
+  }
+}
