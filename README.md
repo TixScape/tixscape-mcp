@@ -1,4 +1,5 @@
 # TixScape MCP server
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tixscape/tixscape-mcp) [![TixScape MCP server on Glama](https://glama.ai/mcp/connectors/com.tixscape/tixscape/badges/score.svg)](https://glama.ai/mcp/connectors/com.tixscape/tixscape)
 
 Compare ticket prices across retailers and find the lowest all-in price, right inside your AI assistant.
 
